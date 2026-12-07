@@ -78,3 +78,9 @@ targets:
     url: "https://www.hmtwatches.in/watches"
     enabled: true
     rule: auto
+  - id: hmt_vijay_lum_quartz_yellow
+    name: "hmt-vijay-lum-quartz-yellow"
+    product_id: 1166
+    url: "https://www.hmtwatches.in/product-1166-hmt-vijay-lum-quartz-yellow"
+    enabled: true
+    rule: auto
