@@ -84,3 +84,9 @@ targets:
     url: "https://www.hmtwatches.in/product-1166-hmt-vijay-lum-quartz-yellow"
     enabled: true
     rule: auto
+  - id: kohinoor_maroon
+    name: "Kohinoor maroon "
+    product_id: 1098
+    url: "https://www.hmtwatches.in/product-1098-hmt-kohinoor-quartz-b1-maroon"
+    enabled: true
+    rule: auto
